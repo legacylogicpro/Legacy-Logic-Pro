@@ -1,0 +1,9 @@
+-- Legacy Logic Pro — seed notes (no direct auth.users insert from SQL in hosted Supabase)
+--
+-- First admin / firm user:
+-- 1. Supabase Dashboard → Authentication → Providers → Email → disable "Enable sign ups" for production.
+-- 2. Authentication → Users → "Add user" → enter email + password (auto-confirm).
+-- 3. That user can sign in at /sign-in; create clients from the app.
+--
+-- Optional: use Supabase Auth Admin API from a secure server script with service_role key
+-- (never expose service_role in the browser).

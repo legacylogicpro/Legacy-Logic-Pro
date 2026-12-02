@@ -1,0 +1,66 @@
+# Environment variables - ignore secrets, keep examples
+.env
+.env.local
+.env.production
+.env.staging
+.env.development
+.env*.local
+!.env.example
+!.env*.example
+
+# Node & Frontend (Next.js)
+node_modules/
+.next/
+out/
+build/
+coverage/
+
+# Python cache & Byte-code
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual environment
+venv/
+.venv/
+env/
+ENV/
+
+# Packaging & Distribution
+dist/
+*.egg-info/
+.eggs/
+
+# Testing & Logs
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Type checker caches
+.mypy_cache/
+.ruff_cache/
+.pytype/
+
+# Local databases (SQLite etc.)
+*.sqlite
+*.db
+*.sqlite3
+
+# SSL / Certs
+*.pem
+*.key
+
+# Local Flask/FastAPI instance config
+instance/
+local_settings.py
+
+# Docker local overrides
+docker-compose.override.yml
+
+# OS & IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
